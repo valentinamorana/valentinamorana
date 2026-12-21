@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="-12 -12 24 24" role="img" aria-label="sparkle">
+<style>.s{transform-origin:0 0;animation:t 2.4s ease-in-out infinite}
+@keyframes t{0%,100%{transform:scale(.75) rotate(0deg);opacity:.75}50%{transform:scale(1.05) rotate(45deg);opacity:1}}
+@media (prefers-reduced-motion:reduce){.s{animation:none}}</style>
+<path class="s" d="M0,-10 C1.2,-2.2 2.2,-1.2 10,0 C2.2,1.2 1.2,2.2 0,10 C-1.2,2.2 -2.2,1.2 -10,0 C-2.2,-1.2 -1.2,-2.2 0,-10Z" fill="#E0559A"/>
+</svg>
